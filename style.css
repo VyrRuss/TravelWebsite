@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.logo{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: brown;
+    width:100%;
+    height: 80px;
+    color:whitesmoke;
+    position: sticky;
+    top:0;
+}
+.logo h1{
+    margin-left: 50px;
+    margin-top: 10px;
+    font-size: 40px;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    margin-right:50px;
+    margin-top:15px;
+}
+.nav-links li a:hover{
+    background-color:rgb(190, 119, 119);
+    text-decoration: underline;
+
+}
+.nav-links li a{
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    padding: 10px 20px;
+}
+.content{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    text-align:center;
+    background-color: rgb(163, 46, 46);
+    height:200px;
+    width:100%;
+    color:whitesmoke;
+    font-size:35px
+}
+.content h2:hover{
+    text-decoration: underline;
+}
+.mainplace{
+    display:grid;
+    grid-template-columns: repeat(4,300px);
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+.place1{
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    height: 400px;
+    width: 300px;
+    box-shadow: 5px 5px 10px rgb(0, 0, 0);
+    text-align: center;
+}
+.place1 img{
+    width: 100%;
+    height: 200px;
+    border-radius: 5px;
+    object-fit: cover;
+}
+.place1 p{
+    margin-top: 10px;
+    font-size: 18px;
+    text-align: center;
+    font-weight: bold;
+}
+.place1 button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: brown;
+    border-radius: 5px;
+    color:whitesmoke;
+}
+.place1 button:hover{
+    background-color: rgb(191, 107, 107);
+}
+.footer{
+    display:flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    height:300px;
+    width:100%;
+    background-color: rgb(146, 41, 41);
+    color:aliceblue;
+    margin-top:50px;
+    padding:20px;
+}
+.f-head p{
+    margin-top:20px;
+}
+.f-head button{
+    margin-top: 20px;
+    height:35px;
+    width:100px;
+    border-radius: 5px;
+    font-size:15px;
+    background-color:rgb(210, 94, 94);
+    color:white;
+    
+}
+.ul-1 li a{
+    text-decoration: none;
+    color:whitesmoke;
+}
+.ul-1 li{
+    list-style: none;
+    gap:20px;
+    color:whitesmoke;
+}
+.ul-2 li a{
+    text-decoration: none;
+    color:whitesmoke;
+}
+.ul-2 li{
+    list-style: none;
+    color:whitesmoke;
+}
+ul{
+    line-height: 40px;
+}
